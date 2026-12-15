@@ -68,3 +68,5 @@ These metrics help compare the quality of learned representations and
 understand the strengths and limitations of each approach.
 
 ## Contributors
+- [Menna Mohamed](https://github.com/menna425)
+- Malak Ali
